@@ -27,4 +27,3 @@ This project was developed as part of the **CODEVEDX Web Development Internship 
 * `script.js` – Calculator functionality
 
 
-Shahnavaz Shamsi
